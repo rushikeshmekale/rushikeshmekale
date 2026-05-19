@@ -8,7 +8,7 @@
 
 <h1 align="center">Hi 👋, I'm Rushikesh Mekale</h1>
 
-<h3 align="center">🚀 Full Stack Developer | 💹 Trader | ⚡ Tech Enthusiast</h3>
+<h3 align="center">🚀 Full Stack Developer | ⚡ Tech Enthusiast</h3>
 
 ---
 
@@ -23,7 +23,7 @@
 ### 👨‍💻 About Me
 
 - 🔭 I’m currently working on **Full Stack Projects**
-- 🌱 Learning **Cloud & DevOps**
+- 🌱 Learning **Cloud**
 - 💬 Ask me about **React, Node.js, JavaScript**
 - ⚡ Fun fact: **I love coding + trading together**
 
