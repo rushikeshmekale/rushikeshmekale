@@ -13,7 +13,7 @@
 ---
 
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=25&pause=1000&color=00F700&center=true&vCenter=true&width=600&lines=Full+Stack+Developer;Crypto+Trader;Open+Source+Enthusiast;Always+Learning+New+Things" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=25&pause=1000&color=00F700&center=true&vCenter=true&width=600&lines=Full+Stack+Developer;Trader;Open+Source+Enthusiast;Always+Learning+New+Things" alt="Typing SVG" />
 </div>
 
 ---
@@ -29,17 +29,6 @@
 
 ---
 
-### 📊 GitHub Stats
-
-<div align="center">
-  
-  <img src="https://github-readme-stats.vercel.app/api?username=rushikeshmekale&show_icons=true&theme=tokyonight" height="150" />
-  
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rushikeshmekale&layout=compact&theme=tokyonight" height="150" />
-
-</div>
-
----
 
 ### 🛠️ Languages and Tools
 
@@ -100,21 +89,7 @@
 
 ---
 
-### 👀 Profile Views
 
-<p align="left">
-  <img src="https://komarev.com/ghpvc/?username=rushikeshmekale&label=Profile%20Views&color=0e75b6&style=flat" />
-</p>
-
----
-
-### 🏆 GitHub Trophies
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=rushikeshmekale&theme=tokyonight&row=1&column=6" />
-</div>
-
----
 
 ### 📈 Contribution Graph
 
